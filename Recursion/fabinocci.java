@@ -1,12 +1,12 @@
 public class fabinocci {
 
-    public static int fabinocci(int n){
+    public static int fabinoccii(int n){
         if(n<=1){
             return n;
         }
-        return fabinocci(n-1) + fabinocci(n-2);
+        return fabinoccii(n-1) + fabinoccii(n-2);
     }
     public static void main(String[] args){
-          System.out.println(fabinocci(4));
+          System.out.println(fabinoccii(4));
     }
 }
